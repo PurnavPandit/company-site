@@ -1,16 +1,24 @@
 body{
-    background-color: skyblue;
+    background-image: url(teambg.jpeg);
+    background-size:cover;
+    color: white;
+    font-family: sans-serif;
+}
+body a{
+    color: white;
 }
 .logo{
     margin-right: 20px;
     height: 75px;
     width: auto;
     display: block;
+    border-radius: 8px;
 }
 .head-nav{
     align-items: center;
-    background-color: aliceblue;
+    background-color: rgb(31, 31, 32);
     display: flex;
+    gap: 10px;
 }
 .nav-bar{
     gap: 28px;
@@ -31,4 +39,116 @@ body{
 a{
     text-decoration: none;
     color: black;
+}
+.head{
+    display: flex;
+    flex-direction: row;
+}
+.head h1{
+    justify-self: center;
+    color: #1e1d1d;
+    background-color: aliceblue;
+    display: block;
+    border: 2px solid #1e1d1d;
+    border-radius: 8px;
+    padding: 5px 5px;
+    margin-right: auto;
+}
+.search{
+    width: fit-content;
+}
+.head input{
+    margin-left: auto;
+    height: fit-content;
+    width: fit-content;
+    align-self: center;
+    padding: 4px 8px;
+}
+.head button{
+    border-radius: 8px;
+    background-color: rgb(3, 7, 191);
+    color: white;
+    padding: 4px 8px;
+}
+.head-team h2{
+    font-weight: 700;
+    display: flex;
+    align-self: center;
+    justify-content: center;
+}
+.hlist{
+    align-items: flex-start;
+    margin: 0 auto;
+    justify-content: center;
+    display: flex;
+    gap: 30px;
+}
+.persona{
+    padding: 20px 24px;
+    background-color: rgba(31, 31, 31, 0.80);
+    text-decoration: none;
+    border:1px rgba(165, 2, 177, 0.8) solid;
+    border-radius: 20px;
+}
+.handle:hover{
+   cursor: pointer;
+}
+.lan,.handle{
+    display: none;
+}
+#ceo{
+    width: fit-content;
+}
+#cto{
+    width: fit-content;
+}
+#cfo{
+    justify-content: center;
+    display: inline-block;
+}
+#ceo:hover .lan, #ceo:hover .handle{
+    display: block;
+}
+#cto:hover .lan,#cto:hover .handle{
+    display: block;
+}
+#cfo:hover .lan, #cfo:hover .handle{
+   display: block;
+}
+.employees{
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.person{
+    text-align: center;
+    display: block;
+    margin-top: 20px;
+    padding: 20px 24px;
+    background-color: rgba(31, 31, 31, 0.80);
+    text-decoration: none;
+    border:1px rgba(165, 2, 177, 0.80) solid;
+    border-radius: 20px;
+    width: 5cm;
+}
+#rtn_n{
+    display: none;
+}
+.divide{
+    display: flex; 
+    justify-content: center; 
+    gap: 30px; 
+    align-items: flex-start;
+}
+.person:hover .handle, .person:hover .lan{
+    display: block;
+}
+.footbox{
+    display: flex; 
+    flex-direction: row; 
+    justify-content: center; 
+    gap: 20px; 
+    margin-top: 20px;
 }
